@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#papers-by-topic"><img src="https://img.shields.io/badge/papers-205-00bcd4" alt="205 papers"></a>
+  <a href="#papers-by-topic"><img src="https://img.shields.io/badge/papers-212-00bcd4" alt="212 papers"></a>
   <a href="#research-topics"><img src="https://img.shields.io/badge/topics-17-6f42c1" alt="17 topics"></a>
   <a href="https://github.com/liuwei-network/awesome-satellite-network/stargazers"><img src="https://img.shields.io/github/stars/liuwei-network/awesome-satellite-network?style=social" alt="Star this repository on GitHub"></a>
   <a href="https://github.com/liuwei-network/awesome-satellite-network/commits/master"><img src="https://img.shields.io/github/last-commit/liuwei-network/awesome-satellite-network?color=1976d2" alt="Last commit"></a>
@@ -29,7 +29,7 @@
 
 <table>
   <tr>
-    <td align="center" width="20%">📚<br><strong>205 Papers</strong><br><sub>Peer-reviewed conference work</sub></td>
+    <td align="center" width="20%">📚<br><strong>212 Papers</strong><br><sub>Peer-reviewed conference work</sub></td>
     <td align="center" width="20%">🧭<br><strong>17 Topics</strong><br><sub>Peer-level research themes</sub></td>
     <td align="center" width="20%">🧩<br><strong>16 Projects</strong><br><sub>Open-source systems</sub></td>
     <td align="center" width="20%">🛠️<br><strong>12 Tools</strong><br><sub>Research utilities</sub></td>
@@ -39,6 +39,13 @@
 
 ## Recent Additions
 
+- Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios — `HotNets 2026` · `Satellite IoT` · `Physical Layer`
+- Rethinking LEO Networks for Users in Orbit — `HotNets 2026` · `Architecture`
+- What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations — `HotNets 2026` · `Ground Segment` · `Resource Management`
+- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026` · `Security`
+- [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026` · `Security` · `Ground Segment` · `Physical Layer`
+- [Horizon: Understanding and Predicting Global Starlink Performance](https://doi.org/10.1145/3805639) — `SIGMETRICS 2026` · `Measurement`
+- [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026` · `Routing` · `Mobility` · `Ground Segment`
 - [Direct-to-Cell Satellite Radio Signal Traceback at Scale](https://dl.acm.org/doi/10.1145/3795866.3844453) — `MobiCom 2026` · `Direct-to-Cell` · `Measurement`
 - [DynaFilter: Cloud-Driven Dynamic Filtering for Satellite Edge Intelligence](https://dl.acm.org/doi/10.1145/3795866.3844496) — `MobiCom 2026` · `Space Computing` · `Sensing`
 - [SkyShare: Constellation-wide Sky Sharing for LEO-Radio Astronomy Coexistence](https://dl.acm.org/doi/10.1145/3795866.3844487) — `MobiCom 2026` · `Resource Management` · `Physical Layer`
@@ -97,6 +104,7 @@ The collection uses 17 peer-level topics. The grid is a navigation index rather 
 Papers are listed under a primary topic and may also appear in additional topics when they make a substantial cross-topic contribution. Intentional duplication is limited to clear cases.
 
 ### Architecture
+- Rethinking LEO Networks for Users in Orbit — `HotNets 2026`
 - [CrowdLink: Unlocking Idle LEO Network Capacity with User Terminals](https://nines-conference.org/papers/p028-Liu.pdf) — `NINeS 2026`
 - [Seamless Inter-Constellation Sharing via Handover-Aware Space-Ground Association](https://doi.org/10.1109/INFOCOM59046.2026.11571351) — `INFOCOM 2026`
 - [The Invisible Hand: Regaining Control of Service Quality from Outsourced Satellite Networks](https://ieeexplore.ieee.org/document/11571494) — `INFOCOM 2026`
@@ -126,6 +134,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Network topology design at 27,000 km/hour](https://dl.acm.org/doi/10.1145/3359989.3365407) — `CoNEXT 2019`
 
 ### Routing
+- [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026`
 - [BIER-DC: Stateless Multicast for In-Orbit Space Data Centers in LEO Constellations](https://arxiv.org/abs/2610.19462) — `ICNP 2026`
 - [How Area Geometry Shapes Link-State Routing Scalability in LEO Networks](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026`
 - [OrbitTransit: Traffic Delivery and Diffusion for Earth Observation via Satellite Mobility](https://dl.acm.org/doi/10.1145/3745756.3809199) — `MobiSys Emerging Ideas 2026`
@@ -154,6 +163,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Delay is Not an Option: Low Latency Routing in Space](https://dl.acm.org/doi/10.1145/3286062.3286075) — `HotNets 2018`
 
 ### Mobility
+- [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026`
 - [Joint Optimization of Handoff and Video Rate in LEO Satellite Networks](https://ieeexplore.ieee.org/document/11571207) — `INFOCOM 2026`
 - [KubeSpace: A Low-Latency and Stable Control Plane for LEO Satellite Container Orchestration](https://ieeexplore.ieee.org/document/11571195) — `INFOCOM 2026`
 - [PMPS: Predictive Multi-Path Scheduling for Handover-Free LEO Communications](https://doi.org/10.1109/INFOCOM59046.2026.11571684) — `INFOCOM 2026`
@@ -167,6 +177,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Geographic Low-Earth-Orbit Networking without QoS Bottlenecks from Infrastructure Mobility](https://ieeexplore.ieee.org/document/9812903) — `IWQoS 2022`
 
 ### Resource Management
+- What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations — `HotNets 2026`
 - [Renewables Power the Orbit? Achieving Sustainable Space Edge Computing via QoS-Aware Offloading](https://doi.org/10.1109/IWQoS70441.2026.11661035) — `IWQoS 2026`
 - [SkyShare: Constellation-wide Sky Sharing for LEO-Radio Astronomy Coexistence](https://dl.acm.org/doi/10.1145/3795866.3844487) — `MobiCom 2026`
 - [STAR-GS: Truthful and Visibility-Aware Resource Scheduling for Ground Station as a Service](https://arxiv.org/abs/2608.22222) — `ICNP 2026`
@@ -192,6 +203,9 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Dynamically Adaptive Cooperation Transmission among Satellite-Ground Integrated Networks](https://ieeexplore.ieee.org/document/9155485) — `INFOCOM 2020`
 
 ### Ground Segment
+- What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations — `HotNets 2026`
+- [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026`
+- [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026`
 - [ISP or Customer? Inferring the Ownership of Public IPs of Non-Cooperative Satellite Internet via Internet Measurements](https://doi.org/10.1109/IWQoS70441.2026.11661212) — `IWQoS 2026`
 - [OrbitTransit: Traffic Delivery and Diffusion for Earth Observation via Satellite Mobility](https://dl.acm.org/doi/10.1145/3745756.3809199) — `MobiSys Emerging Ideas 2026`
 - [Renewables Power the Orbit? Achieving Sustainable Space Edge Computing via QoS-Aware Offloading](https://doi.org/10.1109/IWQoS70441.2026.11661035) — `IWQoS 2026`
@@ -225,6 +239,8 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [A Case for Stateless Mobile Core Network Functions in Space](https://dl.acm.org/doi/abs/10.1145/3544216.3544233) — `SIGCOMM 2022`
 
 ### Physical Layer
+- Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios — `HotNets 2026`
+- [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026`
 - [SkyShare: Constellation-wide Sky Sharing for LEO-Radio Astronomy Coexistence](https://dl.acm.org/doi/10.1145/3795866.3844487) — `MobiCom 2026`
 - [CommSAR: Enabling Bidirectional Communication in SAR Imaging Satellites via Shared Waveform](https://dl.acm.org/doi/10.1145/3789240.3829144) — `SIGCOMM 2026`
 - [Pinpointing Transmitting LEO Satellites from a Single Passive Array](https://dl.acm.org/doi/10.1145/3745756.3809228) — `MobiSys 2026`
@@ -262,6 +278,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Lightweight Retransmission for Random Access in Satellite Networks](https://ieeexplore.ieee.org/document/8485806) — `INFOCOM 2018`
 
 ### Measurement
+- [Horizon: Understanding and Predicting Global Starlink Performance](https://doi.org/10.1145/3805639) — `SIGMETRICS 2026`
 - [Characterizing the Configuration of Starlink Queuing](https://dl.acm.org/doi/10.1145/3777912.3809153) — `IMC 2026`
 - [Direct-to-Cell Satellite Radio Signal Traceback at Scale](https://dl.acm.org/doi/10.1145/3795866.3844453) — `MobiCom 2026`
 - [ISP or Customer? Inferring the Ownership of Public IPs of Non-Cooperative Satellite Internet via Internet Measurements](https://doi.org/10.1109/IWQoS70441.2026.11661212) — `IWQoS 2026`
@@ -356,6 +373,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Dual Adversarial Network for Unsupervised Ground/Satellite-to-Aerial Scene Adaptation](https://dl.acm.org/doi/10.1145/3394171.3413893) — `MM 2020`
 
 ### Satellite IoT
+- Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios — `HotNets 2026`
 - [Data-Centric Direct-to-Cell Satellite IoT for Remote Monitoring](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026`
 - [Planet-Scale IoT Connectivity via LEO Satellites](https://dl.acm.org/doi/10.1145/3789240.3829147) — `SIGCOMM 2026`
 - [B2LoRa: Boosting LoRa Transmission for Satellite-IoT Systems with Blind Coherent Combining](https://dl.acm.org/doi/10.1145/3680207.3723463) — `MobiCom 2025`
@@ -394,6 +412,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Space Odyssey: An Experimental Software Security Analysis of Satellites](https://doi.org/10.1109/SP46215.2023.10351029) — `S&P 2023` · 🏆 Distinguished Paper Award
 
 #### Network Attacks
+- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026`
 - [Time-varying Bottleneck Links in LEO Satellite Networks: Identification, Exploits, and Countermeasures](https://www.ndss-symposium.org/ndss-paper/time-varying-bottleneck-links-in-leo-satellite-networks-identification-exploits-and-countermeasures/) — `NDSS 2025`
 - [StarMaze: Ring-based Attack in Satellite Internet Constellations](https://ieeexplore.ieee.org/abstract/document/10682867) — `IWQoS 2024`
 - [Energy Drain Attack in Satellite Internet Constellations](https://ieeexplore.ieee.org/document/10188709) — `IWQoS 2023`
@@ -422,6 +441,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [Orbit-based Authentication Using TDOA Signatures in Satellite Networks](https://dl.acm.org/doi/abs/10.1145/3448300.3469132) — `WiSec 2021`
 
 #### Spoofing
+- [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026`
 - [GNSS-WASP: GNSS Wide Area SPoofing](https://www.usenix.org/conference/usenixsecurity25/presentation/tibaldo) — `USENIX Security 2025`
 - [Wireless Signal Injection Attacks on VSAT Satellite Modems](https://www.usenix.org/conference/usenixsecurity24/presentation/bisping) — `USENIX Security 2024`
 - [Satellite Spoofing from A to Z: On the Requirements of Satellite Downlink Overshadowing Attacks](https://dl.acm.org/doi/abs/10.1145/3558482.3590190) — `WiSec 2023`

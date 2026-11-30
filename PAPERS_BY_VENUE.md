@@ -5,7 +5,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/conference%20papers-205-00bcd4" alt="205 conference papers">
+  <img src="https://img.shields.io/badge/conference%20papers-212-00bcd4" alt="212 conference papers">
   <img src="https://img.shields.io/badge/venues-21-6f42c1" alt="21 venues">
 </p>
 
@@ -122,8 +122,11 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <a id="hotnets"></a>
 
 <details markdown="1">
-<summary><strong>HotNets</strong> · 19 papers</summary>
+<summary><strong>HotNets</strong> · 22 papers</summary>
 
+- Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios — `HotNets 2026` · `Physical Layer` · `Satellite IoT`
+- Rethinking LEO Networks for Users in Orbit — `HotNets 2026` · `Architecture`
+- What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations — `HotNets 2026` · `Ground Segment` · `Resource Management`
 - [Sustainability or Survivability? Eliminating the Need to Choose in LEO Satellite Constellations](https://conferences.sigcomm.org/hotnets/2025/papers/hotnets25-final233.pdf) — `HotNets 2025` · `Reliability`
 - [Anyone, Anywhere, not Everyone, Everywhere: Starlink Doesn’t End the Digital Divide](https://conferences.sigcomm.org/hotnets/2025/papers/hotnets25-final35.pdf) — `HotNets 2025` · `Measurement`
 - [A Road map for the Democratization of Space-Based Communications](https://dl.acm.org/doi/10.1145/3696348.3696866) — `HotNets 2024` · `Architecture`
@@ -205,8 +208,10 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <a id="wisec"></a>
 
 <details markdown="1">
-<summary><strong>WiSec</strong> · 5 papers</summary>
+<summary><strong>WiSec</strong> · 7 papers</summary>
 
+- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026` · `Security`
+- [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026` · `Ground Segment` · `Physical Layer` · `Security`
 - [VSAsTer: Uncovering Inherent Security Issues in Current VSAT System Practices](https://dl.acm.org/doi/10.1145/3643833.3656139) — `WiSec 2024` · `Security`
 - [Satellite Spoofing from A to Z: On the Requirements of Satellite Downlink Overshadowing Attacks](https://dl.acm.org/doi/abs/10.1145/3558482.3590190) — `WiSec 2023` · `Physical Layer` · `Security`
 - [Orbit-based Authentication Using TDOA Signatures in Satellite Networks](https://dl.acm.org/doi/abs/10.1145/3448300.3469132) — `WiSec 2021` · `Security`
@@ -237,8 +242,9 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <a id="conext"></a>
 
 <details markdown="1">
-<summary><strong>CoNEXT</strong> · 7 papers</summary>
+<summary><strong>CoNEXT</strong> · 8 papers</summary>
 
+- [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026` · `Routing` · `Mobility` · `Ground Segment`
 - [SkyRipple: Decentralized Routing for Multi-Shell Low-Earth-Orbit Satellite Constellation Networks](https://dl.acm.org/doi/abs/10.1145/3786285) — `CoNEXT 2026` · `Routing`
 - [A Holistic Approach to Non-Terrestrial 5G Networking with LEO Satellites: Algorithms, Experiments, and Insights](https://dl.acm.org/doi/abs/10.1145/3769001) — `CoNEXT 2025` · `Architecture` · `Direct-to-Cell`
 - [Vivisecting Starlink Throughput: Measurement and Prediction](https://dl.acm.org/doi/abs/10.1145/3768971) — `CoNEXT 2025` · `Measurement`
@@ -323,8 +329,9 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <a id="sigmetrics"></a>
 
 <details markdown="1">
-<summary><strong>SIGMETRICS</strong> · 5 papers</summary>
+<summary><strong>SIGMETRICS</strong> · 6 papers</summary>
 
+- [Horizon: Understanding and Predicting Global Starlink Performance](https://doi.org/10.1145/3805639) — `SIGMETRICS 2026` · `Measurement`
 - [A Variegated Look at Direct-to-Cell Satellites in the Wild](https://dl.acm.org/doi/10.1145/3788086) — `SIGMETRICS 2026` · `Direct-to-Cell` · `Measurement`
 - [A Comprehensive Study of Satellite Network Performance During Severe or Extreme Geomagnetic Storms over 1.5 Years (May 2024 - Oct 2025)](https://dl.acm.org/doi/10.1145/3788084) — `SIGMETRICS 2026` · `Measurement` · `Reliability`
 - [Exploring the 5G Digital Divide in the Non-Contiguous US: LEO Satellites to the Rescue?](https://dl.acm.org/doi/10.1145/3771568) — `SIGMETRICS 2026` · `Measurement`
