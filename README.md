@@ -49,19 +49,6 @@
 - [Direct-to-Cell Satellite Radio Signal Traceback at Scale](https://dl.acm.org/doi/10.1145/3795866.3844453) — `MobiCom 2026` · `Direct-to-Cell` · `Measurement`
 - [DynaFilter: Cloud-Driven Dynamic Filtering for Satellite Edge Intelligence](https://dl.acm.org/doi/10.1145/3795866.3844496) — `MobiCom 2026` · `Space Computing` · `Sensing`
 - [SkyShare: Constellation-wide Sky Sharing for LEO-Radio Astronomy Coexistence](https://dl.acm.org/doi/10.1145/3795866.3844487) — `MobiCom 2026` · `Resource Management` · `Physical Layer`
-- [Measuring Starlink Aviation Around the World](https://dl.acm.org/doi/10.1145/3777912.3839781) — `IMC 2026` · 🏆 Best Student Paper Award · `Measurement`
-- [Data-Centric Direct-to-Cell Satellite IoT for Remote Monitoring](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026` · `Direct-to-Cell` · `Satellite IoT`
-- [CommSAR: Enabling Bidirectional Communication in SAR Imaging Satellites via Shared Waveform](https://dl.acm.org/doi/10.1145/3789240.3829144) — `SIGCOMM 2026` · `Physical Layer` · `Ground Segment`
-- [Planet-Scale IoT Connectivity via LEO Satellites](https://dl.acm.org/doi/10.1145/3789240.3829147) — `SIGCOMM 2026` · `Satellite IoT` · `Measurement`
-- [Dissecting the StarLink: Characterizing Queuing and Flow Dynamics in the Starlink Network](https://dl.acm.org/doi/10.1145/3789240.3829162) — `SIGCOMM 2026` · `Measurement` · `Transport`
-- [Achieving Efficient Storage and Communication via Collaboration](https://dl.acm.org/doi/10.1145/3789240.3829176) — `SIGCOMM 2026` · `Space Computing` · `Sensing` · `Resource Management`
-
-- [Seamless Inter-Constellation Sharing via Handover-Aware Space-Ground Association](https://doi.org/10.1109/INFOCOM59046.2026.11571351) — `INFOCOM 2026` · `Architecture` · `Mobility` · `Resource Management`
-- [PMPS: Predictive Multi-Path Scheduling for Handover-Free LEO Communications](https://doi.org/10.1109/INFOCOM59046.2026.11571684) — `INFOCOM 2026` · `Routing` · `Mobility` · `Resource Management`
-- [SaTor: Exploring Satellite Routing in Tor to Reduce Latency](https://ieeexplore.ieee.org/abstract/document/11573531) — `S&P 2026` · `Routing` · `Security`
-- [KubeSpace: A Low-Latency and Stable Control Plane for LEO Satellite Container Orchestration](https://ieeexplore.ieee.org/document/11571195) — `INFOCOM 2026` · `Mobility` · `Resource Management` · `Space Computing`
-- [A Variegated Look at Direct-to-Cell Satellites in the Wild](https://dl.acm.org/doi/10.1145/3788086) — `SIGMETRICS 2026` · `Direct-to-Cell` · `Measurement`
-- [SERENADE: A Digital Twin Emulator for LEO Satellite Networking At-Scale](https://dl.acm.org/doi/10.1145/3774906.3802777) — `SenSys 2026` · `Experimental Platforms`
 
 ## Research Topics
 
