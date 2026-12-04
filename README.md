@@ -42,7 +42,7 @@
 - Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios — `HotNets 2026` · `Satellite IoT` · `Physical Layer`
 - Rethinking LEO Networks for Users in Orbit — `HotNets 2026` · `Architecture`
 - What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations — `HotNets 2026` · `Ground Segment` · `Resource Management`
-- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026` · `Security`
+- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026` · `Direct-to-Cell` · `Security`
 - [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026` · `Security` · `Ground Segment` · `Physical Layer`
 - [Horizon: Understanding and Predicting Global Starlink Performance](https://doi.org/10.1145/3805639) — `SIGMETRICS 2026` · `Measurement`
 - [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026` · `Routing` · `Mobility` · `Ground Segment`
@@ -212,15 +212,17 @@ Papers are listed under a primary topic and may also appear in additional topics
 - [A Distributed and Hybrid Ground Station Network for Low Earth Orbit Satellites](https://dl.acm.org/doi/10.1145/3422604.3425926) — `HotNets 2020`
 
 ### Direct-to-Cell
-- [Data-Centric Direct-to-Cell Satellite IoT for Remote Monitoring](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026`
-- [Direct-to-Cell Satellite Radio Signal Traceback at Scale](https://dl.acm.org/doi/10.1145/3795866.3844453) — `MobiCom 2026`
 - [A Variegated Look at Direct-to-Cell Satellites in the Wild](https://dl.acm.org/doi/10.1145/3788086) — `SIGMETRICS 2026`
+- [Data-Centric Direct-to-Cell Satellite IoT for Remote Monitoring](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026`
+- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026`
+- [Direct-to-Cell Satellite Radio Signal Traceback at Scale](https://dl.acm.org/doi/10.1145/3795866.3844453) — `MobiCom 2026`
 - [LPG: Raise Your Location Privacy Game in Direct-to-Cell LEO Satellite Networks](https://www.usenix.org/conference/usenixsecurity26/presentation/shi-quan) — `USENIX Security 2026` · 🏆 Distinguished Paper Award
 - [SigHitching: Efficient Non-Broadcast Paging in Direct-to-Cell LEO Satellite Networks](https://ieeexplore.ieee.org/document/11571622) — `INFOCOM 2026`
 - [A Holistic Approach to Non-Terrestrial 5G Networking with LEO Satellites: Algorithms, Experiments, and Insights](https://dl.acm.org/doi/abs/10.1145/3769001) — `CoNEXT 2025`
 - [Direct-to-Cell Satellite Network without Satellite Navigation](https://dl.acm.org/doi/10.1145/3718958.3750522) — `SIGCOMM 2025`
 - [Mind the Location Leakage in LEO Direct-to-Cell Satellite Networks](https://www.computer.org/csdl/proceedings-article/sp/2025/223600b026/26hiU4FcBjy) — `S&P 2025`
 - [SkyOctopus: Enabling Low-Latency Mobile Satellite Network through Multiple Anchors](https://ieeexplore.ieee.org/document/11044594) — `INFOCOM 2025`
+- [Accelerating Handover in Mobile Satellite Network](https://ieeexplore.ieee.org/document/10621115) — `INFOCOM 2024`
 - [Democratizing Direct-to-Cell Low Earth Orbit Satellite Networks](https://www.usenix.org/conference/nsdi24/presentation/liu-lixin) — `NSDI 2024` · 🏆 Outstanding Paper Award
 - [The Dark Side of Scale: Insecurity of Direct-to-Cell Satellite Mega-Constellations](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a149/1Ub246TR9EA) — `S&P 2024`
 - [A Case for Stateless Mobile Core Network Functions in Space](https://dl.acm.org/doi/abs/10.1145/3544216.3544233) — `SIGCOMM 2022`

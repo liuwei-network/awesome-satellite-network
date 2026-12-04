@@ -103,7 +103,7 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 - [Resource-efficient In-orbit Detection of Earth Objects](https://doi.org/10.1109/INFOCOM52122.2024.10621328) — `INFOCOM 2024` · `Resource Management` · `Space Computing` · `Sensing`
 - [SKYCASTLE: Taming LEO Mobility to Facilitate Seamless and Low-latency Satellite Internet Services](https://ieeexplore.ieee.org/document/10621390) — `INFOCOM 2024` · `Mobility`
 - [Your Mega-Constellations Can Be Slim: A Cost-Effective Approach for Constructing Survivable and Performant LEO Satellite Networks](https://ieeexplore.ieee.org/document/10621083) — `INFOCOM 2024` · `Topology` · `Reliability`
-- [Accelerating Handover in Mobile Satellite Network](https://ieeexplore.ieee.org/document/10621115) — `INFOCOM 2024` · `Mobility`
+- [Accelerating Handover in Mobile Satellite Network](https://ieeexplore.ieee.org/document/10621115) — `INFOCOM 2024` · `Mobility` · `Direct-to-Cell`
 - [SECO: Multi-Satellite Edge Computing Enabled Wide-Area and Real-Time Earth Observation Missions](https://ieeexplore.ieee.org/document/10621270) — `INFOCOM 2024` · `Space Computing` · `Sensing`
 - [In-Orbit Processing or Not? Sunlight-Aware Task Scheduling for Energy-Efficient Space Edge Computing Networks](https://ieeexplore.ieee.org/document/10621268) — `INFOCOM 2024` · `Resource Management` · `Space Computing`
 - [Achieving Resilient and Performance-Guaranteed Routing in Space-Terrestrial Integrated Networks](https://ieeexplore.ieee.org/abstract/document/10229104) — `INFOCOM 2023` · `Routing`
@@ -210,7 +210,7 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <details markdown="1">
 <summary><strong>WiSec</strong> · 7 papers</summary>
 
-- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026` · `Security`
+- [Denied by Border: Denial-of-Service Attack Exploiting Location Restrictions in Non-Terrestrial Networks](https://doi.org/10.1145/3765613.3811676) — `WiSec 2026` · `Direct-to-Cell` · `Security`
 - [SideDish: Low-Cost Anti-Spoofing Countermeasure for Satellite Data Communications](https://doi.org/10.1145/3765613.3811684) — `WiSec 2026` · `Ground Segment` · `Physical Layer` · `Security`
 - [VSAsTer: Uncovering Inherent Security Issues in Current VSAT System Practices](https://dl.acm.org/doi/10.1145/3643833.3656139) — `WiSec 2024` · `Security`
 - [Satellite Spoofing from A to Z: On the Requirements of Satellite Downlink Overshadowing Attacks](https://dl.acm.org/doi/abs/10.1145/3558482.3590190) — `WiSec 2023` · `Physical Layer` · `Security`
