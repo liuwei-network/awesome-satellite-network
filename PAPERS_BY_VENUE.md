@@ -122,11 +122,12 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <a id="hotnets"></a>
 
 <details markdown="1">
-<summary><strong>HotNets</strong> · 22 papers</summary>
+<summary><strong>HotNets</strong> · 23 papers</summary>
 
-- Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios — `HotNets 2026` · `Physical Layer` · `Satellite IoT`
-- Rethinking LEO Networks for Users in Orbit — `HotNets 2026` · `Architecture`
-- What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations — `HotNets 2026` · `Ground Segment` · `Resource Management`
+- [How to Dream in Space (Without Getting Burned): A Perspective on LEO Networking Research](https://doi.org/10.1145/3847290.3859968) — `HotNets 2026` · `Architecture`
+- [Frozen Radio Silicon Need Not Freeze Access: Concurrent Satellite-IoT Uplink on Deployed Radios](https://doi.org/10.1145/3847290.3859959) — `HotNets 2026` · `Physical Layer` · `Satellite IoT`
+- [Rethinking LEO Networks for Users in Orbit](https://doi.org/10.1145/3847290.3859933) — `HotNets 2026` · `Architecture`
+- [What Goes Around Comes Around: Predictive Ground Station Selection For LEO Constellations](https://doi.org/10.1145/3847290.3859943) — `HotNets 2026` · `Ground Segment` · `Resource Management`
 - [Sustainability or Survivability? Eliminating the Need to Choose in LEO Satellite Constellations](https://conferences.sigcomm.org/hotnets/2025/papers/hotnets25-final233.pdf) — `HotNets 2025` · `Reliability`
 - [Anyone, Anywhere, not Everyone, Everywhere: Starlink Doesn’t End the Digital Divide](https://conferences.sigcomm.org/hotnets/2025/papers/hotnets25-final35.pdf) — `HotNets 2025` · `Measurement`
 - [A Road map for the Democratization of Space-Based Communications](https://dl.acm.org/doi/10.1145/3696348.3696866) — `HotNets 2024` · `Architecture`
@@ -242,8 +243,9 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <a id="conext"></a>
 
 <details markdown="1">
-<summary><strong>CoNEXT</strong> · 8 papers</summary>
+<summary><strong>CoNEXT</strong> · 9 papers</summary>
 
+- [Enabling Live Video Contribution Using LEO Satellites](https://doi.org/10.1145/3856965) — `CoNEXT 2026` · `Content Delivery` · `Measurement`
 - [Paving the Way for Link-State Routing in Satellite Networks with Fast and Seamless Ground Station Handovers](https://doi.org/10.1145/3856972) — `CoNEXT 2026` · `Routing` · `Mobility` · `Ground Segment`
 - [SkyRipple: Decentralized Routing for Multi-Shell Low-Earth-Orbit Satellite Constellation Networks](https://dl.acm.org/doi/abs/10.1145/3786285) — `CoNEXT 2026` · `Routing`
 - [A Holistic Approach to Non-Terrestrial 5G Networking with LEO Satellites: Algorithms, Experiments, and Insights](https://dl.acm.org/doi/abs/10.1145/3769001) — `CoNEXT 2025` · `Architecture` · `Direct-to-Cell`
@@ -261,10 +263,10 @@ Papers are grouped by publication venue and ordered by year. Topic tags connect 
 <summary><strong>ICNP</strong> · 14 papers</summary>
 
 - [BIER-DC: Stateless Multicast for In-Orbit Space Data Centers in LEO Constellations](https://arxiv.org/abs/2610.19462) — `ICNP 2026` · `Routing` · `Space Computing`
-- [Data-Centric Direct-to-Cell Satellite IoT for Remote Monitoring](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026` · `Direct-to-Cell` · `Satellite IoT`
-- [How Area Geometry Shapes Link-State Routing Scalability in LEO Networks](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026` · `Routing`
+- Data-Centric Direct-to-Cell Satellite IoT for Remote Monitoring — `ICNP 2026` · `Direct-to-Cell` · `Satellite IoT`
+- How Area Geometry Shapes Link-State Routing Scalability in LEO Networks — `ICNP 2026` · `Routing`
 - [STAR-GS: Truthful and Visibility-Aware Resource Scheduling for Ground Station as a Service](https://arxiv.org/abs/2608.22222) — `ICNP 2026` · `Ground Segment` · `Resource Management`
-- [Tackling the Dynamism Paradox: Congestion Control for Ambiguous Signals in LEO Satellite Networks](https://icnp26.cs.ucr.edu/acceptedpapers.html) — `ICNP 2026` · `Transport`
+- Tackling the Dynamism Paradox: Congestion Control for Ambiguous Signals in LEO Satellite Networks — `ICNP 2026` · `Transport`
 - [ERA-LEO: An Efficient Rate Adaptation with Probabilistic Constellation Shaping for LEO Satellite Networks](https://doi.org/10.1109/ICNP65844.2025.11192403) — `ICNP 2025` · `Resource Management` · `Physical Layer`
 - [NDN's Stateful Forwarding Plane in the Presence of Ground-Satellite Handovers](https://doi.org/10.1109/ICNP61940.2024.10858574) — `ICNP 2024` · `Routing` · `Mobility`
 - [The Space Above the Sky: Uniting Global-Scale Ground Station as a Service for Efficient Orbital Data Processing](https://doi.org/10.1109/ICNP61940.2024.10858567) — `ICNP 2024` · `Ground Segment` · `Space Computing`
