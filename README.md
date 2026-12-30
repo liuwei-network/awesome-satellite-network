@@ -32,7 +32,7 @@
     <td align="center" width="20%">📚<br><strong>214 Papers</strong><br><sub>Peer-reviewed conference work</sub></td>
     <td align="center" width="20%">🧭<br><strong>17 Topics</strong><br><sub>Peer-level research themes</sub></td>
     <td align="center" width="20%">🧩<br><strong>16 Projects</strong><br><sub>Open-source systems</sub></td>
-    <td align="center" width="20%">🛠️<br><strong>12 Tools</strong><br><sub>Research utilities</sub></td>
+    <td align="center" width="20%">🛠️<br><strong>13 Tools</strong><br><sub>Research utilities</sub></td>
     <td align="center" width="20%">🗂️<br><strong>28 Datasets</strong><br><sub>Public research data</sub></td>
   </tr>
 </table>
@@ -509,6 +509,7 @@ Papers are listed under a primary topic and may also appear in additional topics
 ### Measurement and telemetry
 - [LEOViz](https://github.com/clarkzjw/LEOViz/) — Records and visualizes serving-satellite estimates, latency, and terminal metrics for Starlink and OneWeb.
 - [starlink-grpc-tools](https://github.com/sparky8512/starlink-grpc-tools) — A collection of scripts for querying, recording, and exporting telemetry from Starlink user terminals over gRPC.
+- [Starport Satellite Outage Monitor](https://github.com/founden-bot/satellite-outage-monitor) - Zero-dependency CLI, Prometheus exporter, Grafana dashboard (ID 26311), and MCP server pairing Starlink/OneWeb/Viasat/Iridium telemetry with independent IODA and RIPE Atlas measurements plus SGP4 link budgets.
 
 ### Visualization
 - [CesiumJS](https://github.com/CesiumGS/cesium) — An open-source JavaScript library for interactive 3D globes, maps, and large-scale satellite visualizations.
